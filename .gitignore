@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.sqlite3
+
+# Environment folders
+env/
+.venv/
+venv/
+
+# Django settings
+*.env
+
+# Local env files and keys (never commit)
+.env
+.env.*
+!.env.example
+eval*
+id_rsa*
+id_ed25519*
+*.pem
+.DS_Store
+
