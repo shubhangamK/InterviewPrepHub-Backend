@@ -101,7 +101,7 @@ SIMPLE_JWT = {
     'REFRESH_TOKEN_LIFETIME': timedelta(days=7),
 }
 
-JWT_SECRET = config('JWT_SECRET', default=SECRET_KEY)
+JWT_SECRET = config('JWT_SECRET')
 JWT_EXPIRATION = 86400000
 
 BREVO_API_KEY = config('BREVO_API_KEY', default='')
